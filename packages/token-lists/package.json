@@ -1,0 +1,1 @@
+{ "name": "@wallet/token-lists", "main": "dist/index.js", "scripts": { "build": "tsc -p tsconfig.json" } }

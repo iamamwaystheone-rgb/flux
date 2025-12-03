@@ -1,0 +1,6 @@
+{
+  "name": "@wallet/api",
+  "type": "module",
+  "scripts": { "dev": "node src/main.js" },
+  "dependencies": { "node-fetch": "^3.3.2" }
+}

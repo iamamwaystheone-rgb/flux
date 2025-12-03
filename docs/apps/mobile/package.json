@@ -1,0 +1,12 @@
+{
+  "name": "@wallet/mobile",
+  "scripts": {
+    "dev": "echo 'Run with Expo or RN CLI'"
+  },
+  "dependencies": {
+    "react": "^18.2.0",
+    "react-native": "0.73.0",
+    "@react-navigation/native": "^6.1.9",
+    "@react-navigation/bottom-tabs": "^6.5.7"
+  }
+}

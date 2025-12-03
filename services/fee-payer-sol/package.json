@@ -1,0 +1,1 @@
+{ "name": "@wallet/fee-payer-sol", "scripts": { "dev": "node src/index.js" }, "dependencies": { "express": "^4.18.2" } }

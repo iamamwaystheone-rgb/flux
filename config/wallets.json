@@ -1,0 +1,11 @@
+{
+  "version": "1.0",
+  "owner": "Marcel",
+  "primary": "0x1985EA6E9c68E1C272d8209f3B478AC2Fdb25c87",
+  "secondary": "0x0000000000001fF3684f28c67538d4D072C22734",
+  "wallets": [
+    { "chain": "ethereum", "address": "0x1985EA6E9c68E1C272d8209f3B478AC2Fdb25c87", "name": "Primary ETH" },
+    { "chain": "base",     "address": "0x1985EA6E9c68E1C272d8209f3B478AC2Fdb25c87", "name": "Primary Base" },
+    { "chain": "ethereum", "address": "0x0000000000001fF3684f28c67538d4D072C22734", "name": "Secondary ETH" }
+  ]
+}
